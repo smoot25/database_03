@@ -1,0 +1,16 @@
+-- 1. employee 테이블 작성
+-- CREATE TABLE employee(
+-- 	emp_id INT PRIMARY KEY AUTO_INCREMENT ,
+--     emp_name VARCHAR(100),
+--     emp_position VARCHAR(100),
+--     emp_salary DECIMAL(10, 2)
+-- );
+
+-- 2. 직원 데이터 추가
+-- INSERT INTO employees(emp_name, emp_position, emp_salary) VALUES
+-- 	('혜린', 'PM', 90000),
+--     ('은우', 'Frontend', 80000),
+--     ('가을', 'Backend', 92000),
+--     ('지수', 'Frontend', 7800),
+--     ('민혁', 'Frontend', 96000),
+--     ('하온', 'Backend', 130000);

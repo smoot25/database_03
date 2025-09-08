@@ -1,0 +1,15 @@
+-- 3-2) PM 직책을 가진 모든 직원의 연봉을 10% 인상한 후 그 결과 확인.
+-- SET SQL_SAFE_UPDATES = 0;
+-- UPDATE employees
+-- SET emp_salary = emp_salary + emp_salary * 0.1
+-- WHERE emp_position = 'PM';
+-- SELECT * FROM employees;
+-- SET SQL_SAFE_UPDATES = 1;
+
+-- 3-3) 모든 Backend' 직책을 가진 직원의 연봉 5% 인상.
+-- SET SQL_SAFE_UPDATES = 0;
+-- UPDATE employees
+-- SET emp_salary = emp_salary + emp_salary * 0.05
+-- WHERE emp_position = 'Backend';
+-- SET SQL_SAFE_UPDATES = 1;
+-- SELECT * FROM employees;
